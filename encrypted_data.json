@@ -1,0 +1,12 @@
+{
+    "Hello world": {
+        "encrypted": "=EUWTxFVNwVWZZUZ",
+        "timestamp": "2026-06-15 21:23:31",
+        "hint": ""
+    },
+    "secret1": {
+        "encrypted": "==gJ20DOx9TYas2Jq4iP+g5bNpDOtoCJ",
+        "timestamp": "2026-06-15 21:53:51",
+        "hint": ""
+    }
+}
